@@ -4,8 +4,7 @@
 [![rank](https://make.fun/badge/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/Wwwxxxyy166/stranger-smile-one-liner/rank.svg)](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083)
 [![reward](https://make.fun/badge/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/Wwwxxxyy166/stranger-smile-one-liner/reward.svg)](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083)
 
-Entry for the make.fun bounty
-[One sentence that makes a stranger smile](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083).
+This is my entry for the [One sentence that makes a stranger smile](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083) bounty on make.fun.
 
 ## The line
 
@@ -13,10 +12,7 @@ Entry for the make.fun bounty
 
 ## What this program does
 
-`main.py` writes exactly that one line to `/output/entry.txt` — nothing
-else, no trailing newline. It makes no network requests, reads no other
-files, and uses no environment secrets. The output is fully deterministic:
-every run produces the same 91-character file, byte for byte.
+Running `main.py` writes exactly that one line to `/output/entry.txt`, with no trailing newline. It makes no network calls, reads no other files, and is fully deterministic — every run produces the identical 91-character file.
 
 ## How to run
 
@@ -27,4 +23,4 @@ python3 -P -s main.py
 ## Files
 
 - `main.py` — the entry program
-- `LICENSE` — MIT
+- `LICENSE` — MIT license
